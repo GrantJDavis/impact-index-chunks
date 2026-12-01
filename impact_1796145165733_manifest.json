@@ -1,0 +1,160 @@
+{
+  "version": 1796145165733,
+  "prefix": "impact",
+  "files": [
+    {
+      "name": "impact_1796145165733_chunk_aa",
+      "bytes": 1572864,
+      "sha256": "8a6f6123eed43fa82d60ad49e1f7307b95ca1feee7388074dffb072ad71998b0"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ab",
+      "bytes": 1572864,
+      "sha256": "07d7de64f2365a9ce3034a29b5695ecbfd8aec589522dbdbc909e2e75f7e3679"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ac",
+      "bytes": 1572864,
+      "sha256": "e3f4525b9ba31e7ced934f103cdba41c97c9fb26009659a6f881d8eb191e6049"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ad",
+      "bytes": 1572864,
+      "sha256": "9b0b13e85dae1acfdcd0ee5233e072233b324b00ec12228b8568a7ea461674fa"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ae",
+      "bytes": 1572864,
+      "sha256": "324fa376f99a419c82f328636de4011b5caf09de75a6fc5801ab4fea28dc55c3"
+    },
+    {
+      "name": "impact_1796145165733_chunk_af",
+      "bytes": 1572864,
+      "sha256": "8f750509707d0ef2e2b8f4187376c4ad6d59afdab3f391ea06e08831e5e067a8"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ag",
+      "bytes": 1572864,
+      "sha256": "1a6b040816d9733b97bef14d8b5471168b90354e8fe09e6cc7bbc7c7958231f4"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ah",
+      "bytes": 1572864,
+      "sha256": "fe04633f33c782ab63375f35fd7b82b0e363780ca19b4fb2fa20733ced336481"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ai",
+      "bytes": 1572864,
+      "sha256": "301907c4ada47a61f3f97f7f76c7ea3031b94f44af9392e62d48e69ec5977cf3"
+    },
+    {
+      "name": "impact_1796145165733_chunk_aj",
+      "bytes": 1572864,
+      "sha256": "a9978fe2f43e16814bd4719076b702384804724c5c0e60ec2b2c29e7c21d339d"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ak",
+      "bytes": 1572864,
+      "sha256": "526330ca6440909a63e4a4b77d840b384b741b6be98eaecda01d9624632f5732"
+    },
+    {
+      "name": "impact_1796145165733_chunk_al",
+      "bytes": 1572864,
+      "sha256": "23c738092843869184ecc31d42dce1811f29fc8d051fccff30063dc27cc3a848"
+    },
+    {
+      "name": "impact_1796145165733_chunk_am",
+      "bytes": 1572864,
+      "sha256": "6d4d15ab58f7213d1b4994944e95dde5a2eef35b407f3d9dc0a8332dd5251cb5"
+    },
+    {
+      "name": "impact_1796145165733_chunk_an",
+      "bytes": 1572864,
+      "sha256": "fbfa72ec7d41f037cc004b76a29a69353485a6b591f6d7889fd0c9e963098453"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ao",
+      "bytes": 1572864,
+      "sha256": "69e636c8e51e6d7ee4854478d4b26eb6f82b16be9b31eaa75c0607eb8aab52fd"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ap",
+      "bytes": 1572864,
+      "sha256": "63d7b87428d18ce49b9f3652ada205d805987346d118a8cd6f1ad17658af6499"
+    },
+    {
+      "name": "impact_1796145165733_chunk_aq",
+      "bytes": 1572864,
+      "sha256": "942c6a79ae37833dd08a3249ebd7352d565df79a3b01040cf0b2461250438089"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ar",
+      "bytes": 1572864,
+      "sha256": "977bd0c4eb0e379a63a11f8682ae3345d56edbb13051c5997db3433e00ddd372"
+    },
+    {
+      "name": "impact_1796145165733_chunk_as",
+      "bytes": 1572864,
+      "sha256": "2bca31056355005f72b9a3c31d547bf3d048c2e895287985ff403a6f6b0d4181"
+    },
+    {
+      "name": "impact_1796145165733_chunk_at",
+      "bytes": 1572864,
+      "sha256": "3dbb3c2ce89fb429c6412ef0dca7d9a9cec51103d97d8a350d8d182271f670fd"
+    },
+    {
+      "name": "impact_1796145165733_chunk_au",
+      "bytes": 1572864,
+      "sha256": "b3aa3102417253d6333fd927772f3eedd31ad6b125c23e77dded689d524e3d93"
+    },
+    {
+      "name": "impact_1796145165733_chunk_av",
+      "bytes": 1572864,
+      "sha256": "727ca76182fc0393b20713876ee22959f153f883fb29c789393a70a37c0e5e82"
+    },
+    {
+      "name": "impact_1796145165733_chunk_aw",
+      "bytes": 1572864,
+      "sha256": "a69843540272116862a0cd9bf30b2f225c53a937a3fd5bc001af85e3925fef5b"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ax",
+      "bytes": 1572864,
+      "sha256": "3520aee4e6f40e417c52ee3f21a9db14278abddf6c24675369226751cd38a340"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ay",
+      "bytes": 1572864,
+      "sha256": "df06def75957169b4ef887d206102558c445621e3d12436dbe02492077771724"
+    },
+    {
+      "name": "impact_1796145165733_chunk_az",
+      "bytes": 1572864,
+      "sha256": "7d09a3a9b8e3c5ef8d4f6b8cc3767da261dd2e17e0252b9bf7c3739d788f3ee0"
+    },
+    {
+      "name": "impact_1796145165733_chunk_ba",
+      "bytes": 397353,
+      "sha256": "44a232218400c56d8adf31bce557424f3899ace4a7fccc5321789bdd00dd4c54"
+    }
+  ],
+  "chunks": 27,
+  "compressedBytes": 41291817,
+  "decompressedBytes": 122207442,
+  "compressedSha256": "d7d0acbf4212cf2d6f95cf11d58e13838d98b295e7ba1a74fd96db0a645f293e",
+  "jsonSha256": "9a177378689b975121d95504d4f94867cc37a29c3e986430a12e338b2eda549f",
+  "indexCreatedAt": "2026-12-01T17:12:38.899Z",
+  "indexChunkCount": 17133,
+  "indexContentItems": 1677,
+  "indexSources": {
+    "blogPosts": 303,
+    "products": 402,
+    "sitePages": 421,
+    "sfscPages": 14,
+    "collections": 0,
+    "transcripts": 305,
+    "bfBlog": 231,
+    "productEnrichments": 364,
+    "blogEnrichments": 0
+  }
+}

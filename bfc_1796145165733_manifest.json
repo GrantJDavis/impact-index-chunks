@@ -1,0 +1,155 @@
+{
+  "version": 1796145165733,
+  "prefix": "bfc",
+  "files": [
+    {
+      "name": "bfc_1796145165733_chunk_aa",
+      "bytes": 1572864,
+      "sha256": "e0104fe745b3032cbb90925f817b9c5495ca7ee1eee11396acf286428643c85d"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_ab",
+      "bytes": 1572864,
+      "sha256": "cd082b1d9c2fa9216f461a054adbbc4eb1eee284211c0b749dae62156d08da5c"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_ac",
+      "bytes": 1572864,
+      "sha256": "d8dd78720d14f94b5e012b12c42e096fa07541861c9143e90e5872cfc53bd444"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_ad",
+      "bytes": 1572864,
+      "sha256": "c8285dee3af246db92613534198cedea1c92ae75751dbb125ace3adda745818a"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_ae",
+      "bytes": 1572864,
+      "sha256": "b69f507c3b3c1fae64db84d89d01f46fb5e2d46b05d8f1843115d8deb89daad8"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_af",
+      "bytes": 1572864,
+      "sha256": "eee121dba8e421001cbe1d1ffdc756bf86db121b56fdc1fe600ad64052e03466"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_ag",
+      "bytes": 1572864,
+      "sha256": "3f1aa154c228e0d632c4ab4e8d80e8d3e589e333018e890ace048ed69352bd86"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_ah",
+      "bytes": 1572864,
+      "sha256": "7170b8aa8880f06c796a87cd3a2bdb602326c3ce8b71a4d237ed3522b24f37f6"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_ai",
+      "bytes": 1572864,
+      "sha256": "f9b1cdbcc86916bb48e825002dc4a8c7dacf7226b1beac0fb6a6105b18298430"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_aj",
+      "bytes": 1572864,
+      "sha256": "79cb1dceb32c5343a4a7c8cdb03f3a2f65029e8629a91a501989b8e3b45d62e3"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_ak",
+      "bytes": 1572864,
+      "sha256": "43fc799945cfae3f15e990bf940bf58893ce83e6229de09ff6d1734ea694af51"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_al",
+      "bytes": 1572864,
+      "sha256": "59aaf61e6ff423a58e37a2714ec3e5dc806ddef32f746f19a7c71627f9539f5a"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_am",
+      "bytes": 1572864,
+      "sha256": "828eec58c7b5f62b12b0bfecbea19b6a56bee7751964e2d7ea56e3c82e968283"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_an",
+      "bytes": 1572864,
+      "sha256": "c4d0f6ae9feb01bc29966a521cddf8cab2ac0b4f0ef1802f6938dfdef6c0cb53"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_ao",
+      "bytes": 1572864,
+      "sha256": "9c892c5b435aa540e3213046427a0b8f1780910f0ceccee2f4f079a8789fddd3"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_ap",
+      "bytes": 1572864,
+      "sha256": "925ab8957e18c36f17bee27bcc0949c1d0fb3c50978b7ae73cfa5ff1d68865ad"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_aq",
+      "bytes": 1572864,
+      "sha256": "5f017be29c633341e833285980366c9e75ee34afc625f1f4726d39b19ce31ec6"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_ar",
+      "bytes": 1572864,
+      "sha256": "83b4a5649a5011ef7f67907e8e8c2b58abbf8096ece7e039eeee4fa4f2272a72"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_as",
+      "bytes": 1572864,
+      "sha256": "ed9308589e8246dfd01d7059631c9b2f6854bbb0ea11ba59f4be64465364de27"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_at",
+      "bytes": 1572864,
+      "sha256": "4855fd1aeb8921d21bc64b59c16084d1d26ab85aaad87091f135118026b2b8a4"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_au",
+      "bytes": 1572864,
+      "sha256": "c3391cb559d74a7372c22eeac8da08965e98271a7bd3ccb85506c082c8846d6c"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_av",
+      "bytes": 1572864,
+      "sha256": "b1444779188c584a418be0496ba475bdc35d24372964364f83442fbfdae86002"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_aw",
+      "bytes": 1572864,
+      "sha256": "6a00233a64b7c26c5f682b675ba369baa77f65ef6c515caacea3d62f942edc73"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_ax",
+      "bytes": 1572864,
+      "sha256": "e4b80f1f7dbc0f958ee7aa04bba38354219496a7b9249a85d4462af7d1fddb8a"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_ay",
+      "bytes": 1572864,
+      "sha256": "004335ab94df0ced97f001af803a350c50c933d99b5ffa28f296cb535f901dd9"
+    },
+    {
+      "name": "bfc_1796145165733_chunk_az",
+      "bytes": 1394062,
+      "sha256": "31be3ace496abd0765a5ad808d92d1e0b9253cadfe700b8e85e9742aec7e1494"
+    }
+  ],
+  "chunks": 26,
+  "compressedBytes": 40715662,
+  "decompressedBytes": 120554982,
+  "compressedSha256": "87efdf446fd4acb09efce8cfd59250f94ac36deea39fea6efd0d01582c428453",
+  "jsonSha256": "8975f3406c6012b8f39704ee79cb0ef420ca478e9fa402e081b3e81f55c8da88",
+  "indexCreatedAt": "2026-12-01T17:12:39.845Z",
+  "indexChunkCount": 17071,
+  "indexContentItems": 1749,
+  "indexSources": {
+    "blogPosts": 303,
+    "products": 475,
+    "sitePages": 421,
+    "sfscPages": 14,
+    "collections": 0,
+    "transcripts": 305,
+    "bfBlog": 231,
+    "productEnrichments": 364,
+    "blogEnrichments": 0
+  }
+}
